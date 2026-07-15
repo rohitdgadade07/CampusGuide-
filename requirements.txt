@@ -1,0 +1,36 @@
+# ============================================================
+# CampusGuide - Requirements (Python 3.12 compatible)
+# ============================================================
+
+# Flask Web Framework
+Flask==3.0.3
+Flask-Session==0.8.0
+Werkzeug==3.0.3
+
+# IBM Watsonx.ai SDK
+ibm-watsonx-ai==1.1.2
+ibm-cloud-sdk-core==3.21.0
+
+# Vector Database
+chromadb>=0.6.0
+
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.11.3
+
+# Sentence Transformers (Embeddings)
+sentence-transformers==3.0.1
+
+# Environment Variables
+python-dotenv==1.0.1
+
+# Utilities
+requests==2.32.3
+numpy==1.26.4
+tqdm==4.66.5
+Pillow==10.4.0
+gunicorn==22.0.0
+
+# Security
+bcrypt==4.2.0
+PyJWT==2.9.0
